@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "net.kinggregv.proximitychat.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"MsgCommandMixin",
+		"PlayerListMixin",
+		"ServerGamePacketListenerImplMixin",
+		"ServerPlayerMixin",
+		"TeamMsgCommandMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

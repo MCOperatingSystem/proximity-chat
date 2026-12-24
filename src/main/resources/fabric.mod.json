@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "proximitychat_mcos",
+	"version": "${version}",
+	"name": "Proximity Chat",
+	"description": "Chat, death messages and leave messages only reach players close by. Server only, players need no mod.",
+	"authors": ["Kinggregv2"],
+	"contact": {
+		"sources": "https://github.com/MCOperatingSystem/proximity-chat"
+	},
+	"license": "GPL-3.0-or-later",
+	"environment": "server",
+	"entrypoints": {
+		"main": ["net.kinggregv.proximitychat.ProximityChat"]
+	},
+	"mixins": ["proximitychat_mcos.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*"
+	}
+}
